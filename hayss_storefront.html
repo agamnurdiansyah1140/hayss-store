@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#344b3a">
+<title>HAYSS — Simple things, beautiful living.</title>
+<style>
+:root{--green:#344b3a;--cream:#f3f0e5;--sage:#a6ad91;--ink:#263329;--white:#fffdf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topline{background:var(--green);color:var(--cream);text-align:center;padding:9px 15px;font-size:11px;letter-spacing:2px}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dcdaca}
+.logo{font-family:Georgia,serif;font-size:29px;letter-spacing:5px;font-weight:bold;color:var(--green)}
+nav{display:flex;gap:28px;font-size:12px;letter-spacing:1px;text-transform:uppercase}nav a:hover{opacity:.6}
+.menu{display:none;border:0;background:none;font-size:22px;color:var(--green)}
+.hero{padding:55px 7% 65px;display:grid;grid-template-columns:1.05fr .95fr;gap:5%;align-items:center;min-height:540px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#68745e}
+h1{font:normal clamp(45px,6vw,76px)/1.05 Georgia,serif;color:var(--green);margin:20px 0}
+.hero p{max-width:390px;line-height:1.8;color:#687066;font-size:14px}
+.cta{display:inline-block;background:var(--green);color:var(--cream);padding:16px 25px;margin-top:20px;font-size:11px;letter-spacing:2px;text-transform:uppercase;transition:.2s}
+.cta:hover{background:#52684f;transform:translateY(-2px)}
+.hero-art{height:410px;background:var(--sage);position:relative;overflow:hidden;display:grid;place-items:center}
+.hero-art:before{content:"";position:absolute;width:70%;height:75%;border:1px solid #e7e7d8;transform:rotate(-8deg)}
+.hero-art span{font:italic 52px Georgia,serif;color:#f3f0e5;z-index:1;letter-spacing:2px}
+.hero-art small{position:absolute;bottom:24px;right:25px;color:#f3f0e5;letter-spacing:3px;font-size:9px}
+.section{padding:70px 7%}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}
+.kicker{font-size:10px;letter-spacing:3px;color:#78816c;text-transform:uppercase}
+h2{font:normal 38px Georgia,serif;color:var(--green);margin:10px 0}
+.muted{font-size:13px;color:#7b8075;line-height:1.7}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.product-photo{height:280px;background:#e2e2d4;display:grid;place-items:center;position:relative;overflow:hidden}
+.product-photo:before{content:"";width:125px;height:165px;border-radius:48% 48% 12px 12px;background:#a6ad91;box-shadow:25px 15px 0 #c7c9b4;transform:rotate(-7deg)}
+.product:nth-child(2) .product-photo{background:#e9e3d5}.product:nth-child(2) .product-photo:before{background:#d0bda0;width:150px;height:125px;border-radius:8px;transform:rotate(7deg)}
+.product:nth-child(3) .product-photo{background:#dce2d7}.product:nth-child(3) .product-photo:before{background:#687c68;width:105px;height:175px;border-radius:50% 50% 8px 8px}
+.product-photo em{position:absolute;bottom:14px;left:15px;font:italic 12px Georgia,serif;color:#52604f}
+.product-info{padding:15px 2px}.product-info h3{font:normal 19px Georgia,serif;color:var(--green);margin:0 0 7px}.price{font-size:12px;color:#74796d}
+.product-info button{margin-top:14px;border:1px solid var(--green);background:transparent;padding:11px 15px;color:var(--green);font-size:10px;letter-spacing:1px;cursor:pointer}
+.product-info button:hover{background:var(--green);color:var(--cream)}
+.story{background:var(--green);color:var(--cream);padding:65px 7%;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.story h2{color:var(--cream);font-size:43px}.story p{line-height:1.9;color:#d7ddcf;font-size:14px}
+.story-mark{border:1px solid #82917d;min-height:220px;display:grid;place-items:center;font:italic 40px Georgia,serif;color:#dfe4d6}
+.contact{text-align:center;padding:75px 7%}.contact h2{font-size:42px}.contact p{max-width:440px;margin:12px auto;color:#777d70;line-height:1.8;font-size:13px}
+footer{background:#e7e5d8;padding:25px 7%;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:1px;color:#66705f}
+@media(max-width:700px){header{height:65px;padding:0 5%}nav{display:none;position:absolute;top:110px;left:0;right:0;background:var(--cream);padding:22px;flex-direction:column;z-index:5}.menu{display:block}.hero{grid-template-columns:1fr;padding:48px 6%;gap:35px}.hero-art{height:290px}.section{padding:55px 6%}.section-head{display:block}.products{grid-template-columns:1fr 1fr;gap:13px}.product-photo{height:190px}.product:last-child{display:none}.story{grid-template-columns:1fr;padding:55px 7%;gap:25px}.story-mark{min-height:150px}footer{gap:12px;flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<div class="topline">A LITTLE NOTE FROM HAYSS — WELCOME TO OUR STORE</div>
+<header>
+  <a class="logo" href="#">HAYSS</a>
+  <nav id="nav"><a href="#home">Home</a><a href="#collection">Collection</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+  <button class="menu" aria-label="Buka menu" onclick="document.getElementById('nav').style.display=document.getElementById('nav').style.display==='flex'?'none':'flex'">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">Thoughtfully selected · Est. 2026</div>
+    <h1>Simple things,<br><i>beautiful living.</i></h1>
+    <p>Temukan pilihan favoritmu bersama HAYSS. Ruang kecil untuk hal-hal sederhana yang membuat hari terasa lebih istimewa.</p>
+    <a class="cta" href="#collection">Explore collection&nbsp; ↗</a>
+  </div>
+  <div class="hero-art"><span>HAYSS</span><small>LIVE WITH INTENTION</small></div>
+</section>
+<section class="section" id="collection">
+  <div class="section-head"><div><div class="kicker">Selected for you</div><h2>Our collection</h2></div><div class="muted">A few things we think you'll love.</div></div>
+  <div class="products">
+    <article class="product"><div class="product-photo"><em>01 / Everyday</em></div><div class="product-info"><h3>Everyday Essential</h3><div class="price">Rp [Harga produk]</div><button onclick="order('Everyday Essential')">ORDER VIA WHATSAPP ↗</button></div></article>
+    <article class="product"><div class="product-photo"><em>02 / The simple edit</em></div><div class="product-info"><h3>The Simple Edit</h3><div class="price">Rp [Harga produk]</div><button onclick="order('The Simple Edit')">ORDER VIA WHATSAPP ↗</button></div></article>
+    <article class="product"><div class="product-photo"><em>03 / Daily favorite</em></div><div class="product-info"><h3>Daily Favorite</h3><div class="price">Rp [Harga produk]</div><button onclick="order('Daily Favorite')">ORDER VIA WHATSAPP ↗</button></div></article>
+  </div>
+  <p class="muted" style="margin-top:22px;font-size:11px">* Nama, foto, dan harga di atas masih contoh dan bisa diganti dengan produk asli HAYSS.</p>
+</section>
+<section class="story" id="story">
+  <div><div class="kicker" style="color:#c2cbb8">A little about us</div><h2>Less, but<br><i>better.</i></h2><p>HAYSS percaya bahwa hal sederhana pun bisa terasa istimewa. Kami ingin menghadirkan pengalaman belanja yang nyaman, pilihan yang berkesan, dan sentuhan kecil yang berarti.</p></div>
+  <div class="story-mark">made with care.</div>
+</section>
+<section class="contact" id="contact"><div class="kicker">Let's connect</div><h2>Say hello to HAYSS.</h2><p>Punya pertanyaan tentang produk atau ingin melakukan pemesanan? Hubungi kami melalui WhatsApp.</p><a class="cta" href="#" onclick="contactStore();return false">Contact our store ↗</a></section>
+</main>
+<footer><span class="logo" style="font-size:20px">HAYSS</span><span>© 2026 HAYSS. SIMPLE THINGS, BEAUTIFUL LIVING.</span><span>MADE WITH CARE.</span></footer>
+<script>
+const WHATSAPP_NUMBER = "62XXXXXXXXXXX"; // Ganti dengan nomor WhatsApp toko, gunakan kode negara 62.
+function order(product){const msg=encodeURIComponent("Halo HAYSS, saya ingin bertanya/memesan "+product+".");if(WHATSAPP_NUMBER.includes("X")){alert("Nomor WhatsApp toko belum diatur. Ganti WHATSAPP_NUMBER di bagian script dengan nomor toko.");return;}window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+msg,"_blank");}
+function contactStore(){if(WHATSAPP_NUMBER.includes("X")){alert("Nomor WhatsApp toko belum diatur. Ganti WHATSAPP_NUMBER di bagian script dengan nomor toko.");return;}window.open("https://wa.me/"+WHATSAPP_NUMBER,"_blank");}
+</script>
+</body></html>
